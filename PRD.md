@@ -12,6 +12,7 @@ Guest
 Front Desk Staff
 Housekeeping
 
+
 **Functional Requirements**
 
 * Front Desk Staff
@@ -36,6 +37,10 @@ Housekeeping
 * Guest
    * Make reservation
    * Check out from stay
+
+**ERD**
+
+![Screen Shot 2023-07-13 at 9 01 23 PM](https://github.com/terrence-newton/hotel-reservation-management/assets/132223028/2aebc69a-e71b-4a26-8027-8acc011d9b12)
 
 **Entities**
 * Room
